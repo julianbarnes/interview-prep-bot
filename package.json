@@ -1,0 +1,17 @@
+{
+  "name": "interview-prep-bot",
+  "version": "1.0.0",
+  "description": "AI agent that helps facilitate the interview prep cycle using Trello.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/julianbarnes/interview-prep-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
